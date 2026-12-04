@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- =========================================================================
+     APP NAME — change it here, in these five places, and nowhere else:
+       1. <title>            2. og:title      3. .brand (header)
+       4. .hero h1           5. <address> + .foot-bar in the footer
+     Placeholders to fill in are marked with class="ph":
+       [DEIN NAME / FIRMA]  [DEINE ADRESSE]  [DEINE E-MAIL]  [ORT]
+     ========================================================================= -->
+<title>AI Endurance Coach</title>
+<meta name="description" content="Adaptive AI training plans for endurance athletes. Sleep, HRV and training load from Garmin Connect, matched against your real calendar. Private beta, developed in Germany.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Endurance Coach">
+<meta property="og:description" content="Adaptive AI training plans for endurance athletes. Private development, closed beta.">
+<meta property="og:locale" content="en_GB">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1B26'/%3E%3Cpath d='M5 19h5l2.5-7 3.5 11 2.5-4H27' fill='none' stroke='%238CC2F0' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============================ header + hero ============================ -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="#8CC2F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19h5l2.5-7 3.5 11 2.5-4H27"/></svg>
+      </span>
+      AI Endurance Coach
+      <span class="brand-sub">Closed beta</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#data">Data &amp; integrations</a>
+      <a href="#beta">Beta</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="badge">Private development · Closed beta</p>
+      <h1 id="hero-title">The plan your body actually recovered from</h1>
+      <p class="lede">AI Endurance Coach reads sleep, HRV and training load from Garmin
+      Connect, checks them against the appointments in your calendar, and writes the one
+      session that fits today. Triathlon, run, bike, strength, in one week.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#beta">Request beta access</a>
+        <a class="btn btn-ghost" href="#data">How it handles your data</a>
+      </div>
+      <p class="hero-note">
+        <span>Independent developer, based in Germany</span>
+        <span>GDPR-first data design</span>
+        <span>No ads, no tracking</span>
+      </p>
+    </div>
+
+    <!-- Illustrative morning readout. Not a screenshot; markup mirrors the app. -->
+    <div class="preview" role="figure" aria-labelledby="preview-title">
+      <div class="preview-bar">
+        <p class="eyebrow">Mon · 06:40</p>
+        <p class="eyebrow">Garmin synced</p>
+      </div>
+      <div class="preview-body">
+        <p class="preview-title" id="preview-title">Your morning readout</p>
+        <dl class="metrics">
+          <div><dt>Sleep score</dt><dd>87</dd></div>
+          <div><dt>HRV</dt><dd>65<span class="unit">ms</span></dd></div>
+          <div><dt>Resting HR</dt><dd>48<span class="unit">bpm</span></dd></div>
+          <div><dt>Sleep</dt><dd>7:36<span class="unit">h</span></dd></div>
+        </dl>
+        <div class="session">
+          <p class="eyebrow">Suggested today</p>
+          <p class="preview-title">Run · Base</p>
+          <ul>
+            <li>Warm up 15 min easy</li>
+            <li>4 × 8 min in zone 2</li>
+            <li>Cool down 10 min</li>
+          </ul>
+          <p class="session-foot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            Moved from Tuesday: your calendar is booked until 18:00 that day, and the
+            quality block still needs a fresh leg.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="wrap preview-caption">Illustrative readout, not a screenshot from a live account.</p>
+</section>
+
+<!-- ================================ features ============================== -->
+<section class="section wrap" id="features" aria-labelledby="features-title">
+  <p class="eyebrow">What the coach does</p>
+  <h2 id="features-title">Three jobs, done every morning</h2>
+  <div class="card-grid">
+
+    <article class="feature">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2-6 3.5 13L14 12h8"/></svg>
+      </span>
+      <h3>Adaptive daily coaching</h3>
+      <p>Sleep duration and score, HRV, resting heart rate and the load you carried into
+      yesterday decide what is trainable today. You get one session, with the reason
+      attached, not a fixed 12-week table you have to grade yourself.</p>
+    </article>
+
+    <article class="feature">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>
+      </span>
+      <h3>Smart schedule integration</h3>
+      <p>Training is planned against your real calendar. When a day fills up or a trip
+      moves, the session moves with it and keeps its purpose: the long ride stays long,
+      the interval day stays on a day you can actually recover from.</p>
+    </article>
+
+    <article class="feature">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.4-3.2 7.9-8 9-4.8-1.1-8-4.6-8-9V6l8-3z"/><path d="M9 12h6M12 9v6"/></svg>
+      </span>
+      <h3>Multi-sport and safety guardrails</h3>
+      <p>Swim, bike, run and strength are sequenced as one block, so brick days and
+      lifting sessions land where they belong. Load ceilings and recovery rules cap the
+      week, and a logged niggle or injury lowers the ceiling until you clear it.</p>
+    </article>
+  </div>
+
+  <p class="footnote">AI Endurance Coach is a training planning tool. It is not a medical
+  device and does not diagnose, treat or prevent any condition. Pain, illness or a
+  sudden change in your metrics is a reason to see a qualified professional.</p>
+</section>
+
+<!-- ============================ data & integrations ======================= -->
+<section class="section wash" id="data" aria-labelledby="data-title">
+  <div class="wrap">
+    <p class="eyebrow">Transparency</p>
+    <h2 id="data-title">What it connects to, and what happens to the data</h2>
+    <p class="lede">The app only asks for the access it needs to build a plan,
+    and every connection can be revoked by you in one step, either in the app or at the
+    provider.</p>
+
+    <div class="stack">
+      <div class="stack-row">
+        <p class="stack-key">Garmin Connect <span class="tag">read only</span></p>
+        <div class="stack-body">
+          <p><span class="stack-label">Data</span> Activities, sleep, HRV, resting heart rate,
+          stress and training status for the account you link.</p>
+          <p><span class="stack-label">Purpose</span> Recovery and load input for the daily plan.</p>
+        </div>
+      </div>
+      <div class="stack-row">
+        <p class="stack-key">Google Calendar <span class="tag">read and write</span></p>
+        <div class="stack-body">
+          <p><span class="stack-label">Data</span> Event times, titles and free slots in the
+          calendars you authorise.</p>
+          <p><span class="stack-label">Purpose</span> Find the time a session fits, and write the
+          planned session back as a calendar event.</p>
+        </div>
+      </div>
+      <div class="stack-row">
+        <p class="stack-key">Google Gemini API <span class="tag">processing</span></p>
+        <div class="stack-body">
+          <p><span class="stack-label">Data</span> The summarised metrics the plan needs, sent
+          over an encrypted API connection.</p>
+          <p><span class="stack-label">Purpose</span> Generate and explain the plan. Never used to
+          train public AI models. <a href="privacy.html#ai">Details in the privacy policy</a>.</p>
+        </div>
+      </div>
+      <div class="stack-row">
+        <p class="stack-key">Apple Sign-In <span class="tag">optional</span></p>
+        <div class="stack-body">
+          <p><span class="stack-label">Data</span> Your Apple user identifier, plus name and email
+          address if you choose to share them.</p>
+          <p><span class="stack-label">Purpose</span> Create and open your account.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3>What we never do</h3>
+    <div class="rules">
+      <p class="rule rule-no">No advertising, no selling or renting your data</p>
+      <p class="rule rule-no">No third-party analytics or tracking on this website</p>
+      <p class="rule rule-no">No storage of third-party passwords. Tokens only, via OAuth 2.0</p>
+      <p class="rule rule-no">No data used to train public or shared AI models</p>
+    </div>
+
+    <p class="footnote">Full account deletion removes your profile, your history and every plan derived
+    from it. Read the complete <a href="privacy.html">privacy policy and
+    Datenschutzerklärung</a>.</p>
+  </div>
+</section>
+
+<!-- ================================== beta ================================ -->
+<section class="section cta" id="beta" aria-labelledby="beta-title">
+  <div class="wrap">
+    <p class="eyebrow">Availability</p>
+    <h2 id="beta-title">Currently in private development and closed beta</h2>
+    <p>There is no public app store listing yet. The first releases go to a small test
+    group, recruited by email, and their feedback shapes the safety rules and the plan
+    quality before the wider launch.</p>
+    <div class="contact-line">
+      <a class="btn btn-primary" href="mailto:[DEINE E-MAIL]?subject=Beta%20access%20AI%20Endurance%20Coach">Request a beta slot</a>
+      <a href="mailto:[DEINE E-MAIL]">[DEINE E-MAIL]</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================================= footer =============================== -->
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>Imprint · Impressum</h3>
+      <address>
+        <span class="ph">[DEIN NAME / FIRMA]</span><br>
+        <span class="ph">[DEINE ADRESSE]</span><br>
+        <span class="ph">[ORT]</span>, Germany<br>
+        <a href="mailto:[DEINE E-MAIL]"><span class="ph">[DEINE E-MAIL]</span></a>
+      </address>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <ul class="foot-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy Policy · Datenschutzerklärung</a></li>
+        <li><a href="#beta">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>This app</h3>
+      <p>iOS and Android, private beta. Data processed in the EU, hosted in Germany.
+      This website loads everything from its own folder: no webfonts, no CDN, no
+      cookies, no third-party requests.</p>
+    </div>
+  </div>
+  <div class="wrap foot-bar">
+    <span>© 2026 <span class="ph">[DEIN NAME / FIRMA]</span></span>
+    <span>Developed in Germany · Made with plain HTML and CSS</span>
+  </div>
+</footer>
+
+</body>
+</html>

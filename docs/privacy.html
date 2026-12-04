@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- =========================================================================
+     PRIVACY POLICY / DATENSCHUTZERKLÄRUNG — template with placeholders.
+     Fill in every span marked class="ph" before submitting this URL to
+     Garmin, Google or Apple:
+       [DEIN NAME / FIRMA]  [DEINE ADRESSE]  [ORT]  [DEINE E-MAIL]
+       [HOSTING-ANBIETER, EU]  [DATUM]
+     Keep the section ids (#s1 … #s11); index.html links to #ai.
+     This text describes one design: health metrics in, plan out, EU hosting,
+     no advertising, no model training. Change the wording wherever your
+     implementation differs, and have the final version reviewed.
+     ========================================================================= -->
+<title>Privacy Policy · Datenschutzerklärung</title>
+<meta name="description" content="Privacy policy for AI Endurance Coach: what health, activity and calendar data is processed, for which purpose, and how users can revoke access or delete their account.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1B26'/%3E%3Cpath d='M5 19h5l2.5-7 3.5 11 2.5-4H27' fill='none' stroke='%238CC2F0' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="#8CC2F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19h5l2.5-7 3.5 11 2.5-4H27"/></svg>
+      </span>
+      AI Endurance Coach
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#data">Data &amp; integrations</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero page-head" aria-labelledby="policy-title">
+  <div class="wrap wrap-narrow">
+    <p class="eyebrow">Legal · Version 1.0 · <span class="ph">[DATUM]</span></p>
+    <h1 id="policy-title">Privacy Policy<br>Datenschutzerklärung</h1>
+    <p class="lede">How AI Endurance Coach collects, uses and protects your personal data,
+    including the health and activity data from Garmin Connect and the calendar entries
+    from Google Calendar. Written for the users of the app and for the review teams of
+    the platform programmes it applies to.</p>
+  </div>
+</section>
+
+<main id="main">
+<article class="doc">
+  <div class="wrap wrap-narrow">
+
+    <div class="toc">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#s1">Summary</a></li>
+        <li><a href="#s2">Data controller</a></li>
+        <li><a href="#s3">Data we process</a></li>
+        <li><a href="#s4">Purpose and legal basis</a></li>
+        <li><a href="#ai">AI processing (Gemini)</a></li>
+        <li><a href="#s6">Third parties and transfers</a></li>
+        <li><a href="#s7">Security</a></li>
+        <li><a href="#s8">Retention and deletion</a></li>
+        <li><a href="#s9">Your rights</a></li>
+        <li><a href="#s10">This website</a></li>
+        <li><a href="#s11">Changes and contact</a></li>
+      </ol>
+    </div>
+
+    <!-- 1 -->
+    <section id="s1">
+      <h2>1. Summary</h2>
+      <div class="doc-lead">
+        <p><strong>AI Endurance Coach</strong> is a personal training planner for
+        endurance athletes. It reads your recovery and training data from Garmin Connect
+        and your appointments from Google Calendar, and uses them to calculate a training
+        plan for you alone.</p>
+        <ul>
+          <li>Your data is used for one purpose: building and adjusting your training plan.</li>
+          <li>We do not sell data, run advertising, or build user profiles for marketing.</li>
+          <li>We do not use your data to train public or shared AI models.</li>
+          <li>Data is stored in the European Union. Every connection can be revoked by you
+          at any time, and the whole account can be deleted.</li>
+        </ul>
+        <p class="muted small">Sections 3, 5 and 6 are the ones
+        that matter most when you decide whether to connect an account.</p>
+      </div>
+    </section>
+
+    <!-- 2 -->
+    <section id="s2">
+      <h2>2. Data controller and contact</h2>
+      <p>The controller for personal data processed by this app, within the meaning of
+      Article 4(7) of the EU General Data Protection Regulation (GDPR / DSGVO), is:</p>
+      <div class="callout">
+        <p><span class="ph">[DEIN NAME / FIRMA]</span><br>
+        <span class="ph">[DEINE ADRESSE]</span><br>
+        <span class="ph">[ORT]</span>, Germany<br>
+        E-mail: <a href="mailto:[DEINE E-MAIL]"><span class="ph">[DEINE E-MAIL]</span></a></p>
+        <p class="muted small">Responsible for content of this website and for the
+        processing decisions described below. Questions about data protection go to the
+        same address; we answer within one month.</p>
+      </div>
+      <p class="muted small">The app is operated by an independent developer and is not
+      affiliated with, endorsed by or certified by Garmin Ltd., Google LLC or Apple Inc.
+      Trademarks belong to their respective owners.</p>
+    </section>
+
+    <!-- 3 -->
+    <section id="s3">
+      <h2>3. Data we process</h2>
+      <p>We collect the smallest set of data that a plan can be built from. Nothing is
+      collected before you connect an account yourself, and each category below arrives
+      only after you grant access to it.</p>
+      <dl class="defs">
+        <div>
+          <dt>a. Account data</dt>
+          <dd>Your e-mail address, or the opaque user identifier that Apple Sign-In
+          provides, plus the display name you choose. Used to create your account, let
+          you sign in again, and reach you about it.</dd>
+        </div>
+        <div>
+          <dt>b. Activity, training and recovery data from Garmin Connect</dt>
+          <dd>After you link your Garmin account: recorded activities (type, duration,
+          distance, pace, power, heart-rate zones), and daily summary values for sleep
+          (duration and score), heart-rate variability (HRV), resting heart rate, stress,
+          Body Battery and training status / training load. This is health-related data
+          under Article 4(15) and Article 9 GDPR, which is why it is processed only on
+          your explicit consent (see section 4).</dd>
+        </div>
+        <div>
+          <dt>c. Calendar data from the Google Calendar API</dt>
+          <dd>For the calendars you authorise: event start and end times, titles and
+          busy/free status. We read this to find windows in which a session is possible,
+          and we write back the events we plan for you. Event descriptions, attachments
+          and guest lists are not required for planning and are not stored beyond what a
+          rescheduling step needs.</dd>
+        </div>
+        <div>
+          <dt>d. Training input you enter</dt>
+          <dd>Goals, available days, preferred disciplines, training history you add by
+          hand, body weight, and notes you record about injuries, complaints or how a
+          session felt. These are the inputs the safety limits and the plan quality
+          depend on.</dd>
+        </div>
+        <div>
+          <dt>e. Technical and usage data</dt>
+          <dd>App version, device model and operating system, and server log entries
+          (IP address in abbreviated form, timestamp, request, error messages). Needed to
+          run the service, keep it secure and reproduce crashes. Not used to track you
+          across other sites or apps.</dd>
+        </div>
+        <div>
+          <dt>f. Messages you send us</dt>
+          <dd>Support and beta feedback you write to us, including anything you choose to
+          attach, such as a screenshot of a plan.</dd>
+        </div>
+      </dl>
+      <p class="muted small">We never ask for, and never store, the password of
+      your Garmin, Google or Apple account. Access happens exclusively through OAuth 2.0
+      authorisation (section 7).</p>
+    </section>
+
+    <!-- 4 -->
+    <section id="s4">
+      <h2>4. Purpose and legal basis</h2>
+      <dl class="defs">
+        <div>
+          <dt>Providing the training plan</dt>
+          <dd>Calculating, explaining and adjusting your daily sessions, and keeping the
+          plan consistent with your calendar.
+          Art. 6(1)(b) GDPR (performance of the contract) and, for the health data from
+          Garmin, Art. 9(2)(a) GDPR (explicit consent).</dd>
+        </div>
+        <div>
+          <dt>Account and sign-in</dt>
+          <dd>Creating your account, restoring access, secure communication.
+          Art. 6(1)(b) GDPR.</dd>
+        </div>
+        <div>
+          <dt>Security and stable operation</dt>
+          <dd>Logging, error analysis, abuse prevention.
+          Art. 6(1)(f) GDPR, legitimate interest in a secure service.</dd>
+        </div>
+        <div>
+          <dt>Support and product improvement</dt>
+          <dd>Answering your requests. Aggregated, non-identifiable statistics may be used
+          to tune the planning rules.
+          Art. 6(1)(b) and 6(1)(f) GDPR.</dd>
+        </div>
+      </dl>
+      <div class="callout">
+        <p><strong>Purpose limitation, stated plainly.</strong> Your fitness, sleep and
+        calendar data is processed to answer one question: what should this athlete train
+        today? It is not used for advertising, not scored for third parties, not sold, and
+        not shared with insurers, employers or partners of any kind.</p>
+      </div>
+    </section>
+
+    <!-- 5 -->
+    <section id="ai">
+      <h2>5. AI processing with the Google Gemini API</h2>
+      <p>Parts of the planning, and the written explanation of a session, are produced
+      with a large language model accessed through the Google Gemini API.</p>
+      <ul>
+        <li><strong>What is sent.</strong> A request contains the summarised values the
+        plan needs: recovery metrics, recent training load, your goal and available time
+        windows, plus any complaint you logged. We send the numbers and the structure, not
+        your whole history.</li>
+        <li><strong>Identifiers.</strong> The model receives a project-internal identifier
+        instead of your name or e-mail address, wherever the task does not require one.</li>
+        <li><strong>Transport.</strong> Requests travel over an encrypted HTTPS/TLS
+        connection to Google's API endpoint. Nothing is sent in plain text or by e-mail.</li>
+        <li><strong>No model training.</strong> Your data is <strong>not</strong> used to
+        train, fine-tune or improve public or shared AI models. We operate on an API tier
+        whose terms exclude the use of submitted prompts and outputs for model training,
+        and we do not use free or consumer tiers for user data.</li>
+        <li><strong>Retention at the provider.</strong> Prompt and response content is kept
+        only as long as the API provider's configured retention requires; plan results are
+        stored in our own system, request payloads are not archived with us.</li>
+        <li><strong>Your say.</strong> The AI step supports the plan; the safety ceilings
+        and the load limits are enforced by deterministic rules in the app and are not
+        delegated to the model.</li>
+      </ul>
+    </section>
+
+    <!-- 6 -->
+    <section id="s6">
+      <h2>6. Third parties, processors and transfers outside the EU</h2>
+      <p>Data reaches outside our own system in exactly these cases:</p>
+      <dl class="defs">
+        <div>
+          <dt>Garmin Connect</dt>
+          <dd>You authorise the app to read your data from Garmin. The data remains yours;
+          Garmin processes it under its own privacy policy, and we receive only what the
+          scopes you granted allow.</dd>
+        </div>
+        <div>
+          <dt>Google (Calendar API, Gemini API)</dt>
+          <dd>Calendar access runs on your Google authorisation, revocable in your Google
+          account at any time. Gemini API calls are processed as a
+          <strong>processor</strong> on our instructions, under data processing terms with
+          Google.</dd>
+        </div>
+        <div>
+          <dt>Apple</dt>
+          <dd>With Apple Sign-In, Apple passes a user identifier and, optionally, name and
+          e-mail address. Apple processes that authentication under its own privacy policy.
+          We cannot see your Apple password.</dd>
+        </div>
+        <div>
+          <dt>Hosting</dt>
+          <dd>The backend and database run inside the European Union with
+          <span class="ph">[HOSTING-ANBIETER, EU]</span>, under an EU processing agreement.
+          Backups stay in the same region.</dd>
+        </div>
+        <div>
+          <dt>Authorities</dt>
+          <dd>Only where we are legally obliged to disclose specific data.</dd>
+        </div>
+      </dl>
+      <p class="small">Google and Apple are US companies. Transfers to them rest on
+          standard contractual clauses (Art. 46 GDPR), and in the relevant areas on the
+          EU-US Data Privacy Framework where the recipient is certified for it. We select
+          EU regions for processing wherever the service offers one.</p>
+    </section>
+
+    <!-- 7 -->
+    <section id="s7">
+      <h2>7. Security</h2>
+      <ul>
+        <li><strong>OAuth 2.0, tokens only.</strong> Connections to Garmin and Google are
+        established through OAuth 2.0 (with PKCE on the mobile client). We store access and
+        refresh tokens, never the password of a third-party account.</li>
+        <li><strong>Encryption.</strong> TLS for data in transit; encrypted storage for
+        tokens and health data at rest. Tokens are held encrypted and are not written to
+        application logs.</li>
+        <li><strong>Least access.</strong> Requested scopes are limited to what planning
+        needs, and backend staff access to production data is restricted and logged.</li>
+        <li><strong>Revoke in one step.</strong> Removing the app's authorisation at Garmin
+        or Google ends the data flow immediately, without contacting us.</li>
+        <li><strong>Residual risk.</strong> No method of transmission or storage is
+        completely secure. We review measures as the app develops and notify you and the
+        responsible supervisory authority in the event of a breach that affects your data.</li>
+      </ul>
+    </section>
+
+    <!-- 8 -->
+    <section id="s8">
+      <h2>8. Retention and deletion</h2>
+      <dl class="defs">
+        <div>
+          <dt>While your account is active</dt>
+          <dd>Health, activity and calendar data is kept to build and compare plans.
+          Newer syncs replace older values for the same day.</dd>
+        </div>
+        <div>
+          <dt>After you disconnect a service</dt>
+          <dd>Data imported from that service stops updating and is deleted within 30 days
+          on request; tokens are discarded at once.</dd>
+        </div>
+        <div>
+          <dt>Server and error logs</dt>
+          <dd>Deleted or anonymised after 14 days at the latest.</dd>
+        </div>
+        <div>
+          <dt>Account deletion</dt>
+          <dd>Deleting your account removes the profile, the imported metrics, the plans
+          and the history derived from them. Backups are overwritten on the next rotation,
+          at most 30 days later. Requests are carried out without undue delay and at the
+          latest within 30 days.</dd>
+        </div>
+      </dl>
+      <p class="muted small">Nothing about your plan is kept after deletion for our own benefit. A minimal
+      record of the deletion itself may remain as long as a legal obligation to be able to
+      demonstrate compliance requires it.</p>
+    </section>
+
+    <!-- 9 -->
+    <section id="s9">
+      <h2>9. Your rights</h2>
+      <ul>
+        <li><strong>Access</strong> (Art. 15): what we hold about you, and a copy of it.</li>
+        <li><strong>Rectification</strong> (Art. 16): correct wrong values, such as a rest-
+        ing heart rate from a faulty sync.</li>
+        <li><strong>Erasure</strong> (Art. 17): full account deletion, including derived
+        plans.</li>
+        <li><strong>Restriction</strong> (Art. 18) and <strong>objection</strong> (Art. 21):
+        pause processing or object to processing based on legitimate interests.</li>
+        <li><strong>Portability</strong> (Art. 20): your data in a structured, machine-
+        readable format.</li>
+        <li><strong>Withdraw consent</strong> (Art. 7(3)): at any time, for the future,
+        without affecting processing that already happened. The quickest route is to revoke
+        the app's authorisation at Garmin, Google or Apple.</li>
+        <li><strong>Complaint</strong> (Art. 77): to the supervisory authority for your
+        place of residence, or to ours in Germany.</li>
+      </ul>
+      <p>Write to <a href="mailto:[DEINE E-MAIL]"><span class="ph">[DEINE E-MAIL]</span></a>.
+      Requests are free of charge and answered within one month. Where an identity question
+      is genuinely open, we may ask for information needed to confirm it.</p>
+    </section>
+
+    <!-- 10 -->
+    <section id="s10">
+      <h2>10. This website</h2>
+      <ul>
+        <li>No cookies, no consent banner needed: this site sets none of its own.</li>
+        <li>No analytics, no social plugins, no tracking pixels, no A/B testing.</li>
+        <li>No external assets. Fonts, styles and the favicon are served from this site's
+        own folder, so loading the page sends no data to a third party.</li>
+        <li>Server log entries created by the request itself (IP address, requested file,
+        timestamp, user agent) are handled by the hosting provider under its own policy and
+        are used only for secure, technical operation.</li>
+        <li>E-mail addresses and postal details in the imprint are published for legally
+        required contact. They must not be used for unsolicited advertising.</li>
+      </ul>
+    </section>
+
+    <!-- 11 -->
+    <section id="s11">
+      <h2>11. Changes to this policy, and language</h2>
+      <p>The app is in private development. When a new data category, service or
+      processing purpose is introduced, this page is updated and the version and date above
+      change with it. A material change to how health data is handled is also announced in
+      the app, and consent is requested again where consent is the legal basis.</p>
+      <p>This policy is written in English. A German version is available
+      <span class="ph">[auf Anfrage / unter privacy-de.html]</span>. In case of
+      differences, the German text of the applicable law prevails for users in Germany.</p>
+      <div class="doc-end">
+        <p class="muted small">Version 1.0 · last updated <span class="ph">[DATUM]</span></p>
+        <p><a class="btn btn-ghost" href="index.html">Back to the home page</a></p>
+      </div>
+    </section>
+
+  </div>
+</article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>Imprint · Impressum</h3>
+      <address>
+        <span class="ph">[DEIN NAME / FIRMA]</span><br>
+        <span class="ph">[DEINE ADRESSE]</span><br>
+        <span class="ph">[ORT]</span>, Germany<br>
+        <a href="mailto:[DEINE E-MAIL]"><span class="ph">[DEINE E-MAIL]</span></a>
+      </address>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <ul class="foot-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy Policy · Datenschutzerklärung</a></li>
+        <li><a href="index.html#beta">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>This app</h3>
+      <p>Adaptive training plans for endurance athletes. Private beta, EU hosting, no
+      advertising.</p>
+    </div>
+  </div>
+  <div class="wrap foot-bar">
+    <span>© 2026 <span class="ph">[DEIN NAME / FIRMA]</span></span>
+    <span>Developed in Germany</span>
+  </div>
+</footer>
+
+</body>
+</html>
